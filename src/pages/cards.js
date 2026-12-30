@@ -1,3 +1,4 @@
+import { useState } from "react";
 import Head from "next/head";
 import { Photo } from "@/components/Story";
 
@@ -7,6 +8,20 @@ const tilt = (e) => {
   el.style.transform = `rotateY(${x * 18}deg) rotateX(${-y * 18}deg)`;
 };
 const reset = (e) => { e.currentTarget.style.transform = ''; };
+
+// Card pehle band hota hai, tap par kitab ki tarah khulta hai
+function GiftCard({ style, title, children }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <div className={`cardwrap ${open ? 'open' : ''}`}>
+      {children}
+      <button className={`cover ${style}`} onClick={() => setOpen(true)} disabled={open} aria-label={`${title} card kholein`}>
+        <span className="bow">🎀</span>
+        <span className="covertitle">{title}</span>
+      </button>
+    </div>
+  );
+}
 
 // Aakhri cheez har line mein photo ka naam hai
 const cards = [
@@ -24,12 +39,14 @@ export default function Cards() {
       <p>Card par ungli ya mouse phiraein</p>
       <div className="cards">
         {cards.map(([style, title, text, icon, pic]) => (
-          <article key={style} className={`card3d ${style}`} onPointerMove={tilt} onPointerLeave={reset} onPointerUp={reset} onPointerCancel={reset}>
+          <GiftCard key={style} style={style} title={title}>
+          <article className={`card3d ${style}`} onPointerMove={tilt} onPointerLeave={reset} onPointerUp={reset} onPointerCancel={reset}>
             <span className="deco a">{icon}</span><span className="deco b">{icon}</span>
             <div className="round"><Photo src={pic} fallback="/photos/her.jpg" label={pic} /></div>
             <h2>{title}</h2>
             <p>{text}</p>
           </article>
+          </GiftCard>
         ))}
       </div>
     </main>

@@ -19,6 +19,11 @@ export default function Us() {
       <h1>Us</h1>
       <p className="script">Mery Esha Jan🥰🥰</p>
       <p>Tasveer par tap ya hover karein 😘</p>
+      <div className="ringstage" aria-hidden="true">
+        <div className="ring">
+          {usPhotos.map((src, i) => <img key={src} src={src} alt="" style={{ '--i': i }} />)}
+        </div>
+      </div>
       <div className="gallery">
         {usPhotos.map((src, i) => <FlipCard key={src} src={src} label={src.split('/').pop()} note={notes[i]} />)}
       </div>
