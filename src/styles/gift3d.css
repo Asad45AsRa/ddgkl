@@ -1,0 +1,84 @@
+/* Gift + 3D theme: sirf design, content aur tasveerain wohi hain */
+body { background: radial-gradient(circle at 20% 10%, #7a1f55, transparent 45%), radial-gradient(circle at 85% 60%, #5a1a6b, transparent 45%), var(--plum); }
+h1:not(.text-transparent), h2:not(.text-transparent) { text-shadow: 0 1px 0 #c98a3d, 0 2px 0 #a86b2c, 0 3px 0 #85501f, 0 10px 18px #0006; }
+.her h2, .her h1 { text-shadow: 0 2px 0 var(--blush), 0 8px 16px #6d1b4b33; }
+
+/* Gift wrap cards */
+.grid-love blockquote, .reason { position: relative; padding-top: 2.4rem; transform-style: preserve-3d;
+  background: linear-gradient(90deg, transparent 12%, #f3c677cc 12% 16%, #ff5c8acc 16% 18%, transparent 18%), linear-gradient(145deg, #ffffff2b, #ffffff0a 55%, #ff5c8a2b);
+  border: 1px solid #f3c677aa; box-shadow: inset 0 1px 0 #fff5, 6px 6px 0 #6d1b4b, 12px 12px 0 #3d0f33, 0 28px 40px #0007; }
+.grid-love blockquote::before, .reason::before { content: '🎀'; position: absolute; top: -1.1rem; left: calc(15% - 1.1rem); font-size: 2.2rem; filter: drop-shadow(0 6px 4px #0008); transform: translateZ(40px); }
+.grid-love { gap: 2rem; padding: 0 .75rem .75rem 0; }
+
+/* Pehla gift box: 3D sides */
+.box { width: 180px; margin-right: 34px; filter: drop-shadow(0 30px 22px #0009); }
+.box .base::after, .box .lid::after { content: ''; position: absolute; top: 0; left: 100%; height: 100%; width: 34px; transform-origin: left; transform: skewY(-35deg);
+  background: linear-gradient(90deg, transparent 40%, #c9963f 40% 60%, transparent 60%), #b8305f; border-radius: 0 6px 6px 0; }
+.box .lid { background-color: #ff7aa0; }
+
+/* Photos: sone ka frame aur gehrai */
+.arch { box-shadow: 8px 8px 0 var(--gold), 16px 16px 0 #a86b2c, 0 40px 60px #0006; }
+.gallery .face { border-image: linear-gradient(135deg, #fff1c9, #f3c677, #a86b2c, #f3c677) 1; box-shadow: inset 0 0 25px #0006; }
+.gallery .flip { filter: drop-shadow(0 22px 18px #0008); }
+.polaroid, .rope img, .hug img { box-shadow: 5px 5px 0 #e8d5c4, 10px 10px 0 #c9a98f, 0 30px 40px #0007; }
+.pop { box-shadow: 0 0 0 6px var(--gold), 0 0 0 12px var(--rose), 0 40px 70px #000a; }
+
+/* 3D buttons */
+.btn, .present { box-shadow: 0 6px 0 #a82a55, 0 14px 22px #0006; transition: translate .15s, box-shadow .15s; }
+.btn:hover, .present:hover { translate: 0 -3px; box-shadow: 0 9px 0 #a82a55, 0 20px 28px #0006; }
+.btn:active, .present:active, .candles button:active { translate: 0 5px; box-shadow: 0 1px 0 #a82a55; }
+.present span { display: inline-block; filter: drop-shadow(0 10px 6px #0007); animation: wiggle3d 3s ease-in-out infinite; }
+
+/* Cake */
+.tier { box-shadow: inset -36px 0 30px #0003, inset 28px 0 24px #fff5, 0 12px 18px #0005; }
+.plate { box-shadow: 0 8px 0 #a86b2c, 0 22px 30px #0008; }
+.cake { display: inline-block; filter: drop-shadow(0 24px 14px #0007); animation: wiggle3d 4s ease-in-out infinite; }
+
+/* Nav */
+.nav { backdrop-filter: blur(10px); box-shadow: 0 -10px 30px #0006; }
+.nav a { background: #ffffff14; box-shadow: 0 4px 0 #14041688; margin-bottom: 4px; }
+.nav a.active { background: linear-gradient(#ff8fb0, var(--rose)); box-shadow: 0 4px 0 #a82a55; }
+
+/* Udtay huay 3D tohfay */
+.fx3d { position: fixed; inset: 0; z-index: 5; overflow: hidden; pointer-events: none; perspective: 700px; }
+.cube { --s: 34px; --c: #ff5c8a; position: absolute; width: var(--s); height: var(--s); transform-style: preserve-3d; animation: spin3d 14s linear infinite; opacity: .8; }
+.cube i { position: absolute; inset: 0; border: 1px solid #fff5;
+  background: linear-gradient(90deg, transparent 42%, #f3c677 42% 58%, transparent 58%), linear-gradient(transparent 42%, #f3c677 42% 58%, transparent 58%), var(--c);
+  transform: rotateY(var(--y, 0deg)) rotateX(var(--x, 0deg)) translateZ(calc(var(--s) / 2)); }
+.cube i:nth-child(2) { --y: 90deg; filter: brightness(.75); }
+.cube i:nth-child(3) { --y: 180deg; }
+.cube i:nth-child(4) { --y: -90deg; filter: brightness(.75); }
+.cube i:nth-child(5) { --x: 90deg; filter: brightness(1.2); }
+.cube i:nth-child(6) { --x: -90deg; filter: brightness(.55); }
+@keyframes spin3d { 0% { transform: translateY(0) rotateX(-20deg) rotateY(0); } 50% { transform: translateY(-45px) rotateX(20deg) rotateY(180deg); } 100% { transform: translateY(0) rotateX(-20deg) rotateY(360deg); } }
+@keyframes wiggle3d { 50% { transform: perspective(400px) rotateY(28deg) translateY(-6px); } }
+@media (max-width: 640px) { .cube { --s: 22px; opacity: .6; } }
+
+/* ===== Special: har page tohfay ki tarah khulta hai ===== */
+.wrap { position: fixed; inset: 0; z-index: 50; pointer-events: none; perspective: 1400px; animation: gone 0s 1.7s forwards; }
+.wrap i { position: absolute; top: 0; bottom: 0; width: 50%; transform-origin: left; animation: doorL 1.2s .45s cubic-bezier(.6,0,.3,1) forwards;
+  background: linear-gradient(90deg, transparent calc(100% - 26px), #f3c677 0), radial-gradient(circle, #ffffff40 3px, transparent 4px) 0 0 / 34px 34px, linear-gradient(135deg, #c92f66, #6d1b4b); }
+.wrap i + i { right: 0; transform-origin: right; animation-name: doorR;
+  background: linear-gradient(90deg, #f3c677 26px, transparent 0), radial-gradient(circle, #ffffff40 3px, transparent 4px) 0 0 / 34px 34px, linear-gradient(225deg, #c92f66, #6d1b4b); }
+.wrap b { position: absolute; top: 50%; left: 50%; font-size: 7rem; line-height: 1; translate: -50% -50%; filter: drop-shadow(0 16px 12px #0009); animation: bow .8s forwards; }
+@keyframes doorL { to { transform: rotateY(-105deg); } }
+@keyframes doorR { to { transform: rotateY(105deg); } }
+@keyframes bow { 60% { transform: scale(1.35) rotate(12deg); opacity: 1; } 100% { transform: scale(0); opacity: 0; } }
+@keyframes gone { to { visibility: hidden; } }
+
+/* Tap par 3D dil */
+.heart3d { position: fixed; z-index: 45; pointer-events: none; font-style: normal; translate: -50% -50%; filter: drop-shadow(0 8px 4px #0007); }
+
+/* Headings ke neechay satin ribbon */
+h1:not(.text-transparent)::before, .love h2::before { content: '🎁'; display: block; font-size: 2.6rem; text-shadow: none; filter: drop-shadow(0 12px 8px #0008); animation: wiggle3d 3.5s ease-in-out infinite; }
+
+/* Har section ek gift tray */
+.grid-love, .gallery, .gifts, .cards { perspective: 1200px; }
+.grid-love blockquote:nth-child(odd), .reason:nth-child(odd) { rotate: y 7deg; }
+.grid-love blockquote:nth-child(even), .reason:nth-child(even) { rotate: y -7deg; }
+.gallery .flip:nth-child(odd) { rotate: -2deg; }
+.gallery .flip:nth-child(even) { rotate: 2deg; }
+.letter p { padding: .9rem 1.2rem; border-radius: 1rem; background: linear-gradient(145deg, #ffffff1f, #ffffff08); box-shadow: 5px 5px 0 #6d1b4b, 0 16px 24px #0005; }
+.arch { animation: float3d 6s ease-in-out infinite; }
+@keyframes float3d { 0%, 100% { transform: perspective(900px) rotateY(-9deg); } 50% { transform: perspective(900px) rotateY(9deg) translateY(-10px); } }
+@media (prefers-reduced-motion: reduce) { .wrap, .heart3d { display: none; } }
