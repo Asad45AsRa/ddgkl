@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 
-const pages = [['/', '🎁 Tohfa'], ['/cards', '💌 Cards'], ['/cake', '🎂 Cake'], ['/us', '📸 Us'], ['/journey', '✨ Safar'], ['/about', '💖 Inshira'], ['/memories', '🌹 Yaadein']];
+const pages = [['/', '🎁 Tohfa'], ['/cards', '💌 Cards'], ['/cake', '🎂 Cake'], ['/surprise', '🎀 Surprise'], ['/us', '📸 Us'], ['/journey', '✨ Safar'], ['/about', '💖 Inshira'], ['/memories', '🌹 Yaadein']];
 
 export default function Nav() {
   const { pathname } = useRouter();
