@@ -99,7 +99,7 @@ export function Candles() {
       {done && <h3>Aameen! Tumhari har jaiz dua qubool ho. I love you, Inshira ❤️</h3>}
 
       <figure className="hug">
-        <img src="/hug.jpeg" alt="Asad aur Inshira" />
+        <img src="/hug.svg" alt="Asad aur Inshira" />
         <figcaption>Meri poori duniya, meri baahon mein 🤗</figcaption>
       </figure>
 

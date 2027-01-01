@@ -25,10 +25,10 @@ function GiftCard({ style, title, children }) {
 
 // Aakhri cheez har line mein photo ka naam hai
 const cards = [
-  ['hearts', 'Happy Birthday', 'Sari zindagi ki Booking hain ap mery', '❤️', '/card1.jpeg'],
-  ['gold', 'My Wife', 'Happy Birthday. Love you always, Asad', '🎀', '/card2.jpeg'],
-  ['berry', 'Enjoy your special day', 'Allah aap ko dunya ki har khushi day.', '🧁', '/card3.jpeg'],
-  ['blush', 'Happy Birthday', 'Hot si bus mujay hi chahyee payari 😉', '🌸', '/card4.jpeg'],
+  ['hearts', 'Happy Birthday', 'Sari zindagi ki Booking hain ap mery', '❤️', '/card1.svg'],
+  ['gold', 'My Wife', 'Happy Birthday. Love you always, Asad', '🎀', '/card2.svg'],
+  ['berry', 'Enjoy your special day', 'Allah aap ko dunya ki har khushi day.', '🧁', '/card3.svg'],
+  ['blush', 'Happy Birthday', 'Hot si bus mujay hi chahyee payari 😉', '🌸', '/card4.svg'],
 ];
 
 export default function Cards() {

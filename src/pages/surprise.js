@@ -3,14 +3,14 @@ import Head from "next/head";
 import Link from "next/link";
 
 const gifts = [
-  { img: "/first.jpeg", title: "Pehla tohfa: meri dua", text: "Allah aap ko lambi umar, sehat aur beshumar khushiyan de. Ameen." },
-  { img: "/hug.jpeg", title: "Ek jaadu ki jhappi", text: "Jab bhi thak jayein, yeh jhappi aap ki hai. Koi expiry date nahi." },
-  { img: "/second.jpeg", title: "Meri pasandeeda muskurahat", text: "Aap hansti hain to mera poora din acha ho jata hai." },
-  { img: "/asd.jpeg", title: "Ek wada", text: "Mushkil ho ya khushi, main aap ke saath khara rahunga." },
-  { img: "/Eye1.jpg", title: "Woh nazar", text: "Lafz kam par jate hain, is liye bas dekhta reh jata hoon." },
-  { img: "/gft.jpeg", title: "Aakhri tohfa: main", text: "Wapsi ya exchange mumkin nahi. Hamesha ke liye aap ka." },
+  { img: "/first.svg", title: "Pehla tohfa: meri dua", text: "Allah aap ko lambi umar, sehat aur beshumar khushiyan de. Ameen." },
+  { img: "/hug.svg", title: "Ek jaadu ki jhappi", text: "Jab bhi thak jayein, yeh jhappi aap ki hai. Koi expiry date nahi." },
+  { img: "/second.svg", title: "Meri pasandeeda muskurahat", text: "Aap hansti hain to mera poora din acha ho jata hai." },
+  { img: "/asd.svg", title: "Ek wada", text: "Mushkil ho ya khushi, main aap ke saath khara rahunga." },
+  { img: "/Eye1.svg", title: "Woh nazar", text: "Lafz kam par jate hain, is liye bas dekhta reh jata hoon." },
+  { img: "/gft.svg", title: "Aakhri tohfa: main", text: "Wapsi ya exchange mumkin nahi. Hamesha ke liye aap ka." },
 ];
-const string = ["/card1.jpeg", "/card2.jpeg", "/card3.jpeg", "/card4.jpeg"];
+const string = ["/card1.svg", "/card2.svg", "/card3.svg", "/card4.svg"];
 
 export default function Surprise() {
   const [open, setOpen] = useState([]);

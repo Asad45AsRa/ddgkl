@@ -7,12 +7,12 @@ let opened = false; // /us se wapas aane par gift dobara na aaye
 
 // Photos public/photos/ mein in hi naamon se rakhein
 export const usPhotos = [
-  '/pic1.jpeg',
-  '/pic2.jpeg',
-  '/pic3.jpeg',
-  '/pic4.jpeg',
-  '/pic5.jpeg',
-  '/pic6.jpeg',
+  '/pic1.svg',
+  '/pic2.svg',
+  '/pic3.svg',
+  '/pic4.svg',
+  '/pic5.svg',
+  '/pic6.svg',
 ];
 
 const quotes = [
@@ -34,7 +34,7 @@ export function Photo({ src, fallback, label }) {
   const [url, setUrl] = useState(src);
   const [missing, setMissing] = useState(false);
   if (missing) return <div className="empty">Yahan {label} aayegi</div>;
-  return <img src={url} alt={label} onError={() => (fallback && url !== fallback ? setUrl(fallback) : url !== '/asd.jpeg' && fallback ? setUrl('/asd.jpeg') : setMissing(true))} />;
+  return <img src={url} alt={label} onError={() => (fallback && url !== fallback ? setUrl(fallback) : url !== '/asd.svg' && fallback ? setUrl('/asd.svg') : setMissing(true))} />;
 }
 
 export function Gift({ children }) {
@@ -65,7 +65,7 @@ export function Hero() {
         <p className="script">Happy Birthday, my dear wife Inshira</p>
       </header>
       <section className="screen her">
-        <div className="arch"><FlipCard src="/second.jpeg" fallback="/asd.jpeg" label="her.jpg" note="Aap ko daikhta hoon to nazar hatanay ko dil nahi karta." /></div>
+        <div className="arch"><FlipCard src="/second.svg" fallback="/asd.svg" label="her.jpg" note="Aap ko daikhta hoon to nazar hatanay ko dil nahi karta." /></div>
         <p className="script">Meri pyari si jaan</p>
         <p>Lakhun bar Fida Jaun Is Hussan pay Ufffffff🥰🥰🥰</p>
         <Link className="btn" href="/cake">Next Mine Hottie😉 🎂</Link>

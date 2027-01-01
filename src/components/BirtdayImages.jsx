@@ -2,9 +2,9 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Card, CardContent } from '@/components/ui/card';
 import Image from 'next/image';
-import Eye from '../../public/asd.jpeg';
-import asad from '../../public/Eye1.jpg';
-import Gft from '../../public/gft.jpeg';
+import Eye from '../../public/asd.svg';
+import asad from '../../public/Eye1.svg';
+import Gft from '../../public/gft.svg';
 
 const BirthdayImages = () => {
   const cards = [
@@ -58,7 +58,7 @@ const BirthdayImages = () => {
 
         {/* Sab se khaas yaad */}
         <motion.div variants={itemVariants} className="max-w-md mx-auto mb-12 p-3 bg-white rounded-3xl shadow-2xl text-center">
-          <img src="/pic5.jpeg" alt="Hamari mulaqat" className="w-full rounded-2xl" />
+          <img src="/pic5.svg" alt="Hamari mulaqat" className="w-full rounded-2xl" />
           <div className="p-5">
             <h2 className="text-3xl mb-3 text-pink-600">Hamari sab se khaas yaad 🤗</h2>
             <p className="text-gray-700 leading-relaxed">

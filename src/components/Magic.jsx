@@ -12,7 +12,7 @@ export function Popup() {
     <div className="overlay" role="dialog" aria-modal="true">
       <div className="pop">
         <button className="close" onClick={() => setLeft(0)} aria-label="Band karein">✕</button>
-        <div className="popimg"><Photo src="/first.jpeg" fallback="/asd.jpeg" label="her.jpg" /></div>
+        <div className="popimg"><Photo src="/first.svg" fallback="/asd.svg" label="her.jpg" /></div>
         <p className="script">Meri khoobsoorat si jaan 😘</p>
         <p>Allah Gawah Is say khoobsoorat kuch hai hi nhi itni cutee larki sirf Esha k ilawa daikh hinnhi saka 🥰🥰</p>
         <small>{left} second</small>

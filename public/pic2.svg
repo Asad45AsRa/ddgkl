@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd1e3"/><stop offset="1" stop-color="#d9c2ff"/></linearGradient></defs>
+<rect width="600" height="600" fill="url(#g)"/>
+<path d="M300 280C190 210 190 120 250 120c30 0 45 20 50 38 5-18 20-38 50-38 60 0 60 90-50 160z" fill="#d6336c"/>
+<g font-family="Georgia, serif" text-anchor="middle" fill="#5b1a45">
+<text x="300" y="370" font-size="38">Yaad 2</text><text x="300" y="425" font-size="26">Saath saath</text></g></svg>
